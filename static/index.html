@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1A2B 猜數字遊戲</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">1A2B 猜數字</h1>
+
+    <div class="info-row">
+      <div class="info-panel timer-panel">
+        <span class="info-label">計時</span>
+        <span id="timer" class="info-value">00:00</span>
+      </div>
+      <div class="info-panel score-panel">
+        <span class="info-label">成績</span>
+        <span id="best-score" class="info-value">—</span>
+      </div>
+    </div>
+
+    <div id="message" class="message" hidden></div>
+
+    <div class="input-row">
+      <input type="text" class="digit-input" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="第 1 位數字">
+      <input type="text" class="digit-input" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="第 2 位數字">
+      <input type="text" class="digit-input" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="第 3 位數字">
+      <input type="text" class="digit-input" maxlength="1" inputmode="numeric" autocomplete="off" aria-label="第 4 位數字">
+    </div>
+
+    <button id="submit-btn" class="btn btn-primary" type="button">送出猜測 (Enter)</button>
+
+    <h2 class="history-title">歷史紀錄</h2>
+    <div id="history" class="history"></div>
+
+    <button id="new-game-btn" class="btn btn-accent" type="button">新遊戲</button>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
